@@ -1,0 +1,72 @@
+/* Valentine’s Day Theme */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    color: #4a1c1c;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: #b3003b;
+    font-size: 3em;
+    text-shadow: 2px 2px #ffd6d6;
+    margin-bottom: 20px;
+}
+
+form {
+    background: #fff0f5;
+    border: 2px solid #ff4d6d;
+    border-radius: 15px;
+    padding: 25px;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 0 0 15px rgba(255, 77, 109, 0.5);
+}
+
+label {
+    font-weight: bold;
+    color: #b3003b;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+input[type="submit"],
+#notes {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ff4d6d;
+    border-radius: 8px;
+    font-size: 1em;
+    background-color: #fff;
+}
+
+#notes {
+    height: 80px;
+}
+
+input[type="submit"] {
+    background-color: #ff4d6d;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #b3003b;
+    transform: scale(1.05);
+}
+
+/* Decorative hearts */
+body::before {
+    content: "❤ ❤ ❤";
+    display: block;
+    font-size: 2em;
+    color: #ff4d6d;
+    margin-bottom: 15px;
+}

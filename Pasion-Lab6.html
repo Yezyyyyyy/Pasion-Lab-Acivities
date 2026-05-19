@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Inventory Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form id="productForm">
+    <label>
+      Product Name:
+      <input type="text" id="productName" required>
+    </label>
+    <label>
+      Price:
+      <input type="number" id="productPrice" step="0.01" required>
+    </label>
+    <label>
+      Stock Quantity:
+      <input type="number" id="productStock" required>
+    </label>
+    <button type="submit">Add Product</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Item Name</th>
+        <th>Price</th>
+        <th>Stock</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody">
+    </tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
